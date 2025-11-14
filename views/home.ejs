@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <style>
+    body{
+      background-color: black;
+    }
+    .navbar-nav .nav-link:hover {
+      color: grey!important;
+    }
+    .carousel-inner img{
+      height: 80vh;
+    }
+    .carousel-indicators{
+      display: flex;
+      justify-content: end;
+      align-items: end;
+      gap: 8px;
+    }
+    .carousel-indicators [data-bs-target] {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: transparent;
+      border: 1px solid white;
+    }
+    .carousel-indicators .active{
+      background-color: antiquewhite;
+    }
+    #list {
+      margin-top: 180px;
+    }
+    #carouselExampleIndicators {
+      position: absolute;
+      z-index: -1;
+    }
+    .list-item {
+      color: white;
+    }
+    a {
+      text-decoration: none;
+      color: white;
+    }
+    a:hover {
+      color: rgb(163, 162, 162);
+    }
+    
+
+  </style>
+</head>
+<body>
+
+<!-- navbar -->
+  <nav class="navbar navbar-expand-lg  navbar-dark bg-dark py-2">
+    <a class="navbar-brand fw-bolder fs-1 ms-5" href="/">Zudio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+      <ul class="navbar-nav ms-auto me-5 mt-lg-0 d-flex gap-5">
+        <li class="nav-item active">
+          <a class="nav-link text-white" href="/navbar/zudionearyou">Zudio Near You </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="/navbar/zworld">Z World</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="/navbar/zstories">Z Stories</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="/navbar/giftcard">Gift Card</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+<!-- carousel -->
+
+  <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+        aria-label="Slide 4"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"
+        aria-label="Slide 5"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="5"
+        aria-label="Slide 6"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="6"
+        aria-label="Slide 7"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="7"
+        aria-label="Slide 8"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="8"
+        aria-label="Slide 9"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="../zudioimgs/home/homecarousel1.jpg" class="d-block w-100" alt="homecarousel1">
+      </div>
+      <div class="carousel-item">
+          <img src="../zudioimgs/home/homecarousel2.jpg" class="d-block w-100" alt="homecarousel2">
+      </div>
+      <div class="carousel-item">
+          <img src="../zudioimgs/home/homecarousel3.jpg" class="d-block w-100" alt="homecarousel3">
+      </div>
+      <div class="carousel-item">
+          <img src="../zudioimgs/home/homecarousel4.jpg" class="d-block w-100" alt="homecarousel4">
+      </div>
+      <div class="carousel-item">
+          <img src="../zudioimgs/home/homecarousel5.jpg" class="d-block w-100" alt="homecarousel5">
+      </div>
+      <div class="carousel-item">
+          <img src="../zudioimgs/home/homecarousel6.jpg" class="d-block w-100" alt="homecarousel6">
+      </div>
+      <div class="carousel-item">
+          <img src="../zudioimgs/home/homecarousel7.jpg" class="d-block w-100" alt="homecarousel7">
+      </div>
+      <div class="carousel-item">
+          <img src="../zudioimgs/home/homecarousel8.jpg" class="d-block w-100" alt="homecarousel8">
+      </div>
+      <div class="carousel-item">
+          <img src="../zudioimgs/home/homecarousel9.jpg" class="d-block h-100 w-100" alt="homecarousel9">
+      </div>
+    </div>
+  </div>
+
+  <!--collections -->
+
+    <div id="list">
+      <div class="d-flex flex-column gap-4 fs-4 fw-bold ms-5 ">
+        <div class="list-item"><a href="/collections/women">Women</a></div>
+        <div class="list-item"><a href="/collections/men">Men</a></div>
+        <div class="list-item"><a href="/collections/ethnic">Ethnic</a></div>
+        <div class="list-item"><a href="/collections/footwear">Foot Wear</a></div>
+      </div>
+    </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"crossorigin="anonymous"></script>
+    
+</body>
+</html>
